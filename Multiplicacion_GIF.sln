@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Multiplicacion_GIF", "Multiplicacion_GIF\Multiplicacion_GIF.csproj", "{BF4159E5-52AC-48A3-AEA3-FBB22071940B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF4159E5-52AC-48A3-AEA3-FBB22071940B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF4159E5-52AC-48A3-AEA3-FBB22071940B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF4159E5-52AC-48A3-AEA3-FBB22071940B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF4159E5-52AC-48A3-AEA3-FBB22071940B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EAD1AB1C-D1C9-47C6-A94A-C3BB720546E1}
+	EndGlobalSection
+EndGlobal
